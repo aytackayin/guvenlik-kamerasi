@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Güncelleme APK'si uygulamanın önbelleğine indirilir ve kurucuya buradan verilir. -->
+<paths>
+    <cache-path name="guncelleme" path="guncelleme/"/>
+</paths>

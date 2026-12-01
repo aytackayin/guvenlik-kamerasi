@@ -61,6 +61,18 @@ paketleme\derle.bat
 
 Çıktı `dist\Güvenlik Kamerası` klasörüne yazılır. Simgeler `web/logo.svg` dosyasından üretilir.
 
+## Android uygulaması
+
+Kaynak kodu `mobil/uygulama` klasöründedir (Flutter). Masaüstü programla aynı Dahua bağlantısını (yerel ağ ya da P2P) kullanır.
+
+- Canlı izleme, kayıtlar (zaman çizelgesi, kare kare ilerleme, 1×–8× hız), kare alma ve seçilen aralığı MP4 olarak galeriye indirme.
+- SN, kullanıcı adı ve şifre DMSS'in "cihazı paylaş" QR koduyla tek seferde girilebilir.
+- **Kapı zili:** Shelly ya da Home Assistant zil çalınca [ntfy](https://ntfy.sh) üzerinden bildirim gönderir; telefon gelen arama gibi çalar, "Kamerayı aç" ile zile atanmış kamera açılır.
+- **Kurulum:** [Releases](https://github.com/aytackayin/guvenlik-kamerasi/releases) sayfasında `android-v…` etiketli sürümden telefonunuza uygun APK'yi indirin (çoğu telefon için `arm64-v8a`).
+- **Güncelleme:** *Ayarlar → Hakkında → Güncellemeleri denetle*. Uygulama açılışta da denetler; yeni sürüm varsa Ayarlar simgesinde işaret çıkar.
+
+Derleme: `mobil\derle.bat` (gereken araçlar ve imza anahtarı dosyanın başında yazılı).
+
 ## Desteklenen cihazlar
 
 Dahua XVR5108HS-I3 üzerinde geliştirilip denendi. Aynı yazılımı kullanan Dahua XVR / NVR modelleri (ve Dahua altyapılı markalar) büyük olasılıkla çalışır.
