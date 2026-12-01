@@ -66,6 +66,7 @@ function usersRender() {
     const acts = $(".dl-actions", el);
     const b = (label, ic, fn, cls = "") => { const x = document.createElement("button"); x.className = `btn small ${cls}`; x.innerHTML = `${icon(ic)}${label}`; x.onclick = (e) => { e.stopPropagation(); fn(); }; acts.appendChild(x); };
     b("Geçmiş", "history", () => logsOpen(u.name, u.name));
+    b("QR kod", "qr", () => userQr(u));
     b("Düzenle", "settings", () => userEdit(u));
     if (!u.reserved && u.name !== me) b("", "x", () => userDelete(u), "icon ghost danger");
     el.onclick = () => logsOpen(u.name, u.name);

@@ -10,6 +10,8 @@ Dahua XVR/NVR izleme programı. Masaüstü (Windows, Python + web arayüz) ve mo
 - `app/media.py` ffmpeg ile canlı akış (`LiveStream`) ve indirme (`Downloader`, `Job`).
 - `app/config.py` ayarlar `%APPDATA%\GuvenlikKamera\ayarlar.json`, şifre DPAPI ile.
 - `app/files.py` indirilenler kütüphanesi; `app/updater.py` GitHub güncelleme; `app/tray.py` Win32 tray.
+- `web/qr.js` QR (DMSS biçimi base64(gzip(JSON)), `ip`=SN): `qrMetni`/`qrCoz`/`qrDosyadanOku`, Kullanıcılar'da `userQr`, Ayarlar'da `#f-qr`. Kütüphaneler `web/vendor/` (qrcode.js, jsQR.js).
+- Tarayıcıda API'siz arayüz önizleme: `.claude/launch.json` → `web-onizleme` (statik sunucu, scratch betiği).
 - `web/app.js` ana arayüz (canlı ızgara, kayıt zaman çizelgesi, ayarlar); `cameras.js` kamera ayarları, `library.js` indirilenler, `explorer.js` disk/kayıt listesi, `users.js` kullanıcılar.
 - Çalıştırma: `python app/main.py`. Paketleme: `paketleme\derle.bat` (PyInstaller) → `dist\Güvenlik Kamerası`.
 - Tarayıcıda deneme: `.claude/launch.json` → `guvenlik` (port 47801).

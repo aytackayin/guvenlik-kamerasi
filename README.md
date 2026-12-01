@@ -21,6 +21,7 @@
 - **Kayıtlar:** Zaman çizelgesinde gün gün gezinme, 1×–8× hızlı oynatma, kare kare ilerleme.
 - **Kırp ve indir:** Kaydın istediğiniz bölümünü MP4, H.264, MKV, AVI, WebM ya da DAV olarak indirin.
 - **Disk ve kullanıcılar:** Disk durumunu görün, cihaz kullanıcılarını ve kamera ayarlarını (çözünürlük, fps, kalite) programdan yönetin.
+- **QR ile paylaşım:** *Ayarlar → Kullanıcılar*'da bir kullanıcı için QR kod oluşturun; kullanıcı telefondaki uygulamada ya da DMSS'te okutunca cihaz ve giriş bilgileri kendiliğinden girilir. *Ayarlar → Genel*'de de bir QR kod resmi seçerek SN, kullanıcı adı ve şifreyi doldurabilirsiniz.
 - **Tray'de çalışır:** İsterseniz pencereyi kapattığınızda program kapanmaz, saat yanındaki bildirim alanında çalışmaya devam eder. Windows açılınca kendiliğinden başlayabilir ve aynı anda yalnızca bir kopyası açılır. Simgeye çift tıklayınca pencere açılır, tek tıklayınca menü gelir: **Aç**, **Bağlantıyı kapat / aç**, **Kapat**.
 - **Kendini günceller:** *Ayarlar → Hakkında* bölümünden yeni sürüm denetlenir ve tek tıkla kurulur.
 
@@ -78,6 +79,8 @@ Derleme: `mobil\derle.bat` (gereken araçlar ve imza anahtarı dosyanın başın
 Dahua XVR5108HS-I3 üzerinde geliştirilip denendi. Aynı yazılımı kullanan Dahua XVR / NVR modelleri (ve Dahua altyapılı markalar) büyük olasılıkla çalışır.
 
 ## Üçüncü taraf yazılımlar
+
+QR kodlar için [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT) ve [jsQR](https://github.com/cozmo/jsQR) (Apache 2.0) kullanılır (`web/vendor`).
 
 Hazır paket, video dönüştürme için [FFmpeg](https://ffmpeg.org) (`ffmpeg.exe`, `ffprobe.exe`) içerir. FFmpeg kendi lisansıyla (GPL) dağıtılır; kaynak koduna ffmpeg.org adresinden ulaşabilirsiniz.
 
